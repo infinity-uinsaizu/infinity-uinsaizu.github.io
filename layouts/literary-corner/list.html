@@ -1,0 +1,45 @@
+{{ define "main" }}
+<link rel="stylesheet" href="{{ "css/literary-corner.css" | relURL }}">
+
+<div class="lc-shell">
+<section class="lc-hero" aria-labelledby="lc-title">
+  <p class="lc-eyebrow">Literary Corner</p>
+  <h1 id="lc-title">FINters, baca apa hari ini?</h1>
+  <p>Tekan tombolnya dan biarkan semesta perpustakaan memilihkan satu novel untukmu. Semua rekomendasi awal ini berasal dari koleksi Perpustakaan UIN SAIZU yang berstatus tersedia saat data dicek.</p>
+</section>
+
+<section class="lc-picker" aria-live="polite">
+  <article class="lc-card" id="lc-card">
+    <div class="lc-cover" aria-hidden="true">
+      <span class="lc-cover-mark">∞</span>
+      <span class="lc-cover-label">INFINITY<br>Literary Corner</span>
+    </div>
+    <div class="lc-book">
+      <p class="lc-status" id="lc-status">Menyiapkan rekomendasi…</p>
+      <h2 id="lc-book-title">Sebentar ya, Mimin lagi mengacak rak.</h2>
+      <p class="lc-author" id="lc-book-author"></p>
+      <dl class="lc-meta">
+        <div>
+          <dt>Tahun</dt>
+          <dd id="lc-book-year">—</dd>
+        </div>
+        <div>
+          <dt>Nomor panggil</dt>
+          <dd id="lc-book-call">—</dd>
+        </div>
+      </dl>
+      <p class="lc-location" id="lc-book-location"></p>
+    </div>
+  </article>
+
+  <div class="lc-actions">
+    <button class="button button-primary lc-random" id="lc-random" type="button">Acak novel</button>
+    <a class="lc-catalog-link" id="lc-catalog" href="https://lib.uinsaizu.ac.id/catalog" target="_blank" rel="noopener noreferrer">Lihat di katalog ↗</a>
+  </div>
+
+  <p class="lc-note" id="lc-note">Status ketersediaan dapat berubah. Cek lagi halaman katalog sebelum datang ke perpustakaan.</p>
+</section>
+</div>
+
+<script src="{{ "js/literary-corner.js" | relURL }}" defer></script>
+{{ end }}
