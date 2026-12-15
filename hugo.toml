@@ -22,11 +22,16 @@ enableRobotsTXT = true
   weight = 1
 
 [[menu.main]]
+  name = "Literary Corner"
+  url = "/literary-corner/"
+  weight = 2
+
+[[menu.main]]
   name = "Anggota"
   url = "/entity/"
-  weight = 2
+  weight = 3
 
 [[menu.main]]
   name = "Tentang"
   url = "/about/"
-  weight = 3
+  weight = 4
